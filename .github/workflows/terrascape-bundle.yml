@@ -1,0 +1,44 @@
+name: Build separate TerraScape datasets
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/terrascape-bundle.yml'
+permissions:
+  contents: read
+jobs:
+  plants:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'openpyxl>=3.1,<4'
+      - run: python terrascape-data/build_power_bundle.py --group plants
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ellenberg-europe
+          path: terrascape-data/bundles/ellenberg-europe.zip
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wcvp-europe-matched
+          path: terrascape-data/bundles/wcvp-europe-matched.zip
+          if-no-files-found: error
+  weather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'openpyxl>=3.1,<4'
+      - run: python terrascape-data/build_power_bundle.py --group weather
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nasa-power-europe-2020-2024
+          path: terrascape-data/bundles/nasa-power-europe-2020-2024.zip
+          if-no-files-found: error
