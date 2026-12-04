@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parent
 RAW=ROOT/'raw'
 RAW.mkdir(exist_ok=True)
 DATA=ROOT/'data'
-PARAMS=['T2M','T2MDEW','RH2M','PRECTOT','ALLSKY_SFC_SW_DWN','WS10M','WD10M','PS']
+PARAMS=['T2M','T2MDEW','RH2M','PRECTOTCORR','ALLSKY_SFC_SW_DWN','WS10M','WD10M','PS']
 
 def get(url,path):
     if path.exists(): return path
