@@ -1,0 +1,66 @@
+name: Publish TerraScape data to repository
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/publish-terrascape-data.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: terrascape-data-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Retrieve all three verified build artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 47332014991 --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/terrascape-artifacts"
+      - name: Validate and stage independent dataset archives
+        env:
+          ARTIFACTS: ${{ runner.temp }}/terrascape-artifacts
+        run: |
+          python - <<'PY'
+          import json, os, shutil, zipfile, hashlib
+          from pathlib import Path
+          source=Path(os.environ['ARTIFACTS'])
+          root=Path('terrascape-data/bundles')
+          specs={
+            'ellenberg-europe':('ellenberg.csv',),
+            'wcvp-europe-matched':('wcvp_taxa.csv','wcvp_distribution.csv'),
+            'nasa-power-europe-2020-2024':('sofia.csv','lisbon.csv','amsterdam.csv','helsinki.csv','innsbruck.csv'),
+          }
+          lines=['# Bundled scientific datasets','','Independent offline ZIP archives generated from original scientific sources. Each archive contains data, source attribution and a manifest.','','| Dataset | ZIP | Source | SHA-256 |','|---|---|---|---|']
+          urls={'ellenberg-europe':'https://zenodo.org/records/7427088','wcvp-europe-matched':'https://doi.org/10.15468/6h8ucr','nasa-power-europe-2020-2024':'https://power.larc.nasa.gov/'}
+          for name,expected in specs.items():
+              src=source/name/(name+'.zip')
+              dest=root/name
+              dest.mkdir(parents=True,exist_ok=True)
+              with zipfile.ZipFile(src) as z:
+                  assert z.testzip() is None
+                  assert set(expected+('DATA-LICENSES.md','manifest.json'))<=set(z.namelist()),z.namelist()
+                  for f in ('DATA-LICENSES.md','manifest.json'):
+                      (dest/f).write_bytes(z.read(f))
+                  meta=json.loads(z.read('manifest.json'))
+                  print(name,json.dumps({k:v for k,v in meta.items() if k not in ('weather',)},ensure_ascii=False)[:2000])
+              shutil.copyfile(src,dest/src.name)
+              digest=hashlib.sha256(src.read_bytes()).hexdigest()
+              lines.append(f'| {name} | [Download ZIP]({name}/{name}.zip) | [Original source]({urls[name]}) | `{digest}` |')
+          (root/'README.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+          PY
+      - name: Commit permanent archives to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f terrascape-data/bundles
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish three offline TerraScape scientific data bundles"
+          git pull --rebase origin main
+          git push origin HEAD:main
