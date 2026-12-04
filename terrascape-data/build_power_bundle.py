@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parent
 RAW=ROOT/'raw'
 RAW.mkdir(exist_ok=True)
 DATA=ROOT/'data'
-PARAMS=['T2M','T2MDEW','RH2M','PRECTOTCORR','ALLSKY_SFC_SW_DWN','WS10M','WD10M','PS']
+PARAMS=['T2M','T2MDEW','RH2M','PRECTOT','ALLSKY_SFC_SW_DWN','WS10M','WD10M','PS']
 
 def get(url,path):
     if path.exists(): return path
@@ -50,7 +50,7 @@ def weather():
     for name,loc in prepare.CONFIG['locations'].items():
         rows=[]; sources=[]
         for year in range(2020,2025):
-            query=urllib.parse.urlencode(dict(parameters=','.join(PARAMS),community='RE',longitude=loc['longitude'],latitude=loc['latitude'],start=f'{year}0101',end=f'{year}1231',format='JSON',**{'time-standard':'UTC'}))
+            query=urllib.parse.urlencode(dict(parameters=','.join(PARAMS),community='SB',longitude=loc['longitude'],latitude=loc['latitude'],start=f'{year}0101',end=f'{year}1231',format='JSON',**{'time-standard':'UTC'}))
             url='https://power.larc.nasa.gov/api/temporal/hourly/point?'+query
             path=get(url,RAW/f'power-{name}-{year}.json')
             obj=json.loads(path.read_text(encoding='utf-8'))
@@ -69,15 +69,32 @@ def weather():
         meta[name]={'rows':len(rows),'sources':sources,'missing_values':{p:sum(r[i+1]=='' for r in rows) for i,p in enumerate(PARAMS)}}
     return meta
 
+def package(name,paths,manifest,notice):
+    out=ROOT/'bundles'/f'{name}.zip'
+    out.parent.mkdir(exist_ok=True)
+    with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
+        for path in paths:
+            z.write(path,path.name)
+        z.writestr('manifest.json',json.dumps(manifest,indent=2))
+        z.writestr('DATA-LICENSES.md',notice)
+    print(out)
+
 def main():
-    if DATA.exists(): shutil.rmtree(DATA)
-    manifest={'created_utc':datetime.now(timezone.utc).isoformat(),'coverage':prepare.CONFIG,**plants(),'weather_source':'NASA POWER (not ERA5-Land)','weather':weather()}
-    (DATA/'manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
-    shutil.copyfile(ROOT/'regions.json',DATA/'regions.json')
-    shutil.copyfile(ROOT/'POWER-DATA-LICENSES.md',DATA/'DATA-LICENSES.md')
-    with zipfile.ZipFile(ROOT/'terrascape-bundled-data.zip','w',zipfile.ZIP_DEFLATED) as z:
-        for p in sorted(DATA.rglob('*')):
-            if p.is_file(): z.write(p,p.relative_to(DATA))
-    print('Bundle created. Review manifest for missing values and units.')
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--group',choices=['plants','weather','all'],default='all')
+    args=parser.parse_args()
+    date=datetime.now(timezone.utc).isoformat()
+    attribution=(ROOT/'POWER-DATA-LICENSES.md').read_text(encoding='utf-8')
+    sections={section.splitlines()[0]:section for section in attribution.split('## ')[1:]}
+    def notice(key): return '# Data attribution\n\n## '+sections[key]+'\n'
+    if args.group in ('plants','all'):
+        plant_meta=plants()
+        p=DATA/'plants'
+        package('ellenberg-europe',[p/'ellenberg.csv'],{'created_utc':date,**plant_meta['ellenberg']},notice('Ellenberg'))
+        package('wcvp-europe-matched',sorted(p.glob('wcvp_*')),{'created_utc':date,'selection':'Matched to Ellenberg taxa; associated accepted names and distributions','ellenberg_source':'https://doi.org/10.5281/zenodo.7427088',**plant_meta['wcvp']},notice('WCVP'))
+    if args.group in ('weather','all'):
+        weather_meta=weather()
+        package('nasa-power-europe-2020-2024',sorted((DATA/'weather').glob('*.csv'))+[ROOT/'regions.json'],{'created_utc':date,'coverage':prepare.CONFIG,'weather_source':'NASA POWER (not ERA5-Land)','weather':weather_meta},notice('NASA POWER'))
 
 if __name__=='__main__': main()
