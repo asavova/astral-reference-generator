@@ -101,15 +101,38 @@ def weather_download():
     for name,location in CONFIG['locations'].items():
         out=target/f'{name}.csv'
         if out.exists(): continue
-        temp=out.with_suffix('.download')
-        client.retrieve('reanalysis-era5-land-timeseries',{'variable':variables,'location':location,'date':CONFIG['start']+'/'+CONFIG['end'],'data_format':'csv'}).download(str(temp))
-        if zipfile.is_zipfile(temp):
-            with zipfile.ZipFile(temp) as z:
-                entries=[x for x in z.namelist() if x.endswith('.csv')]
-                if len(entries)!=1: raise ValueError(f'Expected one CSV; inspect {temp}')
-                with z.open(entries[0]) as src,out.open('wb') as dst: shutil.copyfileobj(src,dst)
-            temp.unlink()
-        else: temp.replace(out)
+        all_rows={}
+        for year in range(int(CONFIG['start'][:4]),int(CONFIG['end'][:4])+1):
+            temp=target/f'{name}-{year}.download'
+            if not temp.exists():
+                partial=temp.with_suffix('.partial')
+                client.retrieve('reanalysis-era5-land-timeseries',{'variable':variables,'location':location,'date':f'{year}-01-01/{year}-12-31','data_format':'csv'}).download(str(partial))
+                partial.replace(temp)
+            with zipfile.ZipFile(temp) if zipfile.is_zipfile(temp) else io.BytesIO(temp.read_bytes()) as archive:
+                if isinstance(archive,zipfile.ZipFile):
+                    payloads=[archive.read(p) for p in archive.namelist() if p.lower().endswith('.csv')]
+                else: payloads=[archive.read()]
+                if not payloads: raise ValueError(f'No CSV in {temp}')
+                for payload in payloads:
+                    reader=csv.DictReader(io.StringIO(payload.decode('utf-8-sig')))
+                    col=next((x for x in reader.fieldnames or [] if x.lower() in ('time','valid_time','date','datetime','timestamp')),None)
+                    if col is None: raise ValueError(f'No time column in {temp}: {reader.fieldnames}')
+                    seen=set()
+                    for row in reader:
+                        t=datetime.fromisoformat(row.pop(col).replace('Z','+00:00'))
+                        if t.tzinfo is not None and t.utcoffset()!=timedelta(0): raise ValueError('Expected UTC')
+                        k=t.replace(tzinfo=None).isoformat()
+                        if k in seen: raise ValueError(f'Duplicate timestamps in {temp}')
+                        seen.add(k)
+                        record=all_rows.setdefault(k,{})
+                        for field,value in row.items():
+                            if field in record and record[field]!=value: raise ValueError(f'Conflicting {field} at {k}')
+                            record[field]=value
+        expected={datetime(y,1,1)+timedelta(hours=h) for y in range(int(CONFIG['start'][:4]),int(CONFIG['end'][:4])+1) for h in range(int((datetime(y+1,1,1)-datetime(y,1,1)).total_seconds()/3600))}
+        if set(all_rows)!={t.isoformat() for t in expected}: raise ValueError(f'Incomplete weather coverage for {name}')
+        fields=sorted({f for r in all_rows.values() for f in r})
+        if any(set(row)!=set(fields) for row in all_rows.values()): raise ValueError(f'Inconsistent weather columns for {name}')
+        write(out,['time']+fields,([k]+[all_rows[k][f] for f in fields] for k in sorted(all_rows)))
 
 def weather_bundle(folder):
     out=DATA/'weather'; out.mkdir(parents=True,exist_ok=True)
