@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/terrascape-bundle.yml'
+      - 'terrascape-data/build_power_bundle.py'
 permissions:
   contents: read
 jobs:
