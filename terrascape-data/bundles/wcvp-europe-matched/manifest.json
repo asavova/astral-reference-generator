@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-04T12:12:03.312708+00:00",
+  "selection": "Matched to Ellenberg taxa; associated accepted names and distributions",
+  "ellenberg_source": "https://doi.org/10.5281/zenodo.7427088",
+  "sha256": "6ff1e084d7e1de5bce526a9952c96fbb0f13b4f2c615b0fc30c055f88bfb5483",
+  "licence": "CC BY 3.0",
+  "matched_ids": 81548,
+  "taxa_rows": 89588,
+  "distribution_rows": 365875
+}

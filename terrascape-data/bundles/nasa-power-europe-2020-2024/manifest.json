@@ -1,0 +1,1657 @@
+{
+  "created_utc": "2026-12-04T12:12:02.620315+00:00",
+  "coverage": {
+    "start": "2020-01-01",
+    "end": "2024-12-31",
+    "locations": {
+      "sofia": {
+        "latitude": 42.7,
+        "longitude": 23.32
+      },
+      "lisbon": {
+        "latitude": 38.72,
+        "longitude": -9.14
+      },
+      "amsterdam": {
+        "latitude": 52.37,
+        "longitude": 4.89
+      },
+      "helsinki": {
+        "latitude": 60.17,
+        "longitude": 24.94
+      },
+      "innsbruck": {
+        "latitude": 47.27,
+        "longitude": 11.39
+      }
+    }
+  },
+  "weather_source": "NASA POWER (not ERA5-Land)",
+  "weather": {
+    "sofia": {
+      "rows": 43848,
+      "sources": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=23.32&latitude=42.7&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+          "sha256": "a91d3cd7edd97bfae9c5d15e2f708082f006348ab7eedcbaabaa8634a2cf7fd1",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20200101",
+            "end": "20201231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              23.32,
+              42.7,
+              834.82
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=23.32&latitude=42.7&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+          "sha256": "e7062ac93dc36bda50ace0c38ff7d5743c64a75b09e2a1b3ffe3e254f6698030",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20210101",
+            "end": "20211231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              23.32,
+              42.7,
+              834.82
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=23.32&latitude=42.7&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+          "sha256": "a8fa894d9f7e3738c0765a274a16ec27b668a1cde8b1358ab0d4214bf806a78d",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20220101",
+            "end": "20221231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              23.32,
+              42.7,
+              834.82
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=23.32&latitude=42.7&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+          "sha256": "a4f7699fdc6ae0375520c881c76f6c2708ea70e6eec0dbc05ba41068f67d641e",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20230101",
+            "end": "20231231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              23.32,
+              42.7,
+              834.82
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=23.32&latitude=42.7&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+          "sha256": "2c979b1b7b2e1db3604c47c6a378718da9ee816f6399c634406e2fbfebd4872a",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20240101",
+            "end": "20241231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              23.32,
+              42.7,
+              834.82
+            ]
+          }
+        }
+      ],
+      "missing_values": {
+        "T2M": 0,
+        "T2MDEW": 0,
+        "RH2M": 0,
+        "PRECTOTCORR": 0,
+        "ALLSKY_SFC_SW_DWN": 0,
+        "WS10M": 0,
+        "WD10M": 0,
+        "PS": 0
+      }
+    },
+    "lisbon": {
+      "rows": 43848,
+      "sources": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=-9.14&latitude=38.72&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+          "sha256": "bf1cc08c241232e1973a99485984b3e430469cc9e3d6af039d2ca263ea380b15",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20200101",
+            "end": "20201231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -9.14,
+              38.72,
+              23.88
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=-9.14&latitude=38.72&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+          "sha256": "98790b4deb9686d419244c8020727ee6ae71f37a529dbb78b007c786ea5d4397",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20210101",
+            "end": "20211231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -9.14,
+              38.72,
+              23.88
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=-9.14&latitude=38.72&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+          "sha256": "e9b1048ad8a3ee34048b2ab2930368db1dde7149bfe20e2e4f83af77e0f28824",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20220101",
+            "end": "20221231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -9.14,
+              38.72,
+              23.88
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=-9.14&latitude=38.72&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+          "sha256": "76b9a6adecec93cfb73a8b10f82b34ba8edf9b0a80ef97589b3374f872c85f54",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20230101",
+            "end": "20231231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -9.14,
+              38.72,
+              23.88
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=-9.14&latitude=38.72&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+          "sha256": "820c6e225d9322b8cb1392d86fe5bb6a9865b3064d6b140c681335a9d0352282",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20240101",
+            "end": "20241231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -9.14,
+              38.72,
+              23.88
+            ]
+          }
+        }
+      ],
+      "missing_values": {
+        "T2M": 0,
+        "T2MDEW": 0,
+        "RH2M": 0,
+        "PRECTOTCORR": 0,
+        "ALLSKY_SFC_SW_DWN": 0,
+        "WS10M": 0,
+        "WD10M": 0,
+        "PS": 0
+      }
+    },
+    "amsterdam": {
+      "rows": 43848,
+      "sources": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=4.89&latitude=52.37&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+          "sha256": "f973377ad63c1d633790dacb7e4be9aa1ad0a604aa9a79ccd8c4e44f611858e2",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20200101",
+            "end": "20201231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              4.89,
+              52.37,
+              -0.95
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=4.89&latitude=52.37&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+          "sha256": "cb5565cfcb0235ae422ee45e418b6264258a343beae121b94ac54c7dbaf6bf6f",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20210101",
+            "end": "20211231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              4.89,
+              52.37,
+              -0.95
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=4.89&latitude=52.37&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+          "sha256": "8e9cb4d9a832b3d29eb1eae28bc18ab26bfea41ca2ed69c4b5d31ad8ee9fd719",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20220101",
+            "end": "20221231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              4.89,
+              52.37,
+              -0.95
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=4.89&latitude=52.37&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+          "sha256": "f612289a854a7216ca1729e3789094e6ad424397e834ba2bd84d33e5179e7813",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20230101",
+            "end": "20231231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              4.89,
+              52.37,
+              -0.95
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=4.89&latitude=52.37&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+          "sha256": "cba9fa9b78ca78dc7f8228ed2cbde384745fa77a701b147696531c2ab2613ea7",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20240101",
+            "end": "20241231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              4.89,
+              52.37,
+              -0.95
+            ]
+          }
+        }
+      ],
+      "missing_values": {
+        "T2M": 0,
+        "T2MDEW": 0,
+        "RH2M": 0,
+        "PRECTOTCORR": 0,
+        "ALLSKY_SFC_SW_DWN": 0,
+        "WS10M": 0,
+        "WD10M": 0,
+        "PS": 0
+      }
+    },
+    "helsinki": {
+      "rows": 43848,
+      "sources": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=24.94&latitude=60.17&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+          "sha256": "e9564ebd7482b112b54d96c6638860a24609a423f37319a81cfc2ee415cc436c",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20200101",
+            "end": "20201231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              24.94,
+              60.17,
+              9.17
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=24.94&latitude=60.17&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+          "sha256": "891a8739da5696515a13dd60728440c92706d751f34960085b0284c5dbdacc9f",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20210101",
+            "end": "20211231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              24.94,
+              60.17,
+              9.17
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=24.94&latitude=60.17&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+          "sha256": "a113c54ac0b18f6ffde777a0f132cab95280b93533668165924bbd96c0db34a1",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20220101",
+            "end": "20221231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              24.94,
+              60.17,
+              9.17
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=24.94&latitude=60.17&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+          "sha256": "18e0e4e6d4ddbc8b86a2040ff4250256d15ca9e98aaffb04bc239f74636342e7",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20230101",
+            "end": "20231231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              24.94,
+              60.17,
+              9.17
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=24.94&latitude=60.17&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+          "sha256": "66d2c92faa2f77cd8936d2010aac50ccfaa88b4b6e990fae147daae7c2705aac",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20240101",
+            "end": "20241231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              24.94,
+              60.17,
+              9.17
+            ]
+          }
+        }
+      ],
+      "missing_values": {
+        "T2M": 0,
+        "T2MDEW": 0,
+        "RH2M": 0,
+        "PRECTOTCORR": 0,
+        "ALLSKY_SFC_SW_DWN": 0,
+        "WS10M": 0,
+        "WD10M": 0,
+        "PS": 0
+      }
+    },
+    "innsbruck": {
+      "rows": 43848,
+      "sources": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=11.39&latitude=47.27&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+          "sha256": "c0a4d1d397b2cd027da4bd89b48be66f2d76fbca840c310e224f9b1430f7eb97",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20200101",
+            "end": "20201231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              11.39,
+              47.27,
+              1207.46
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=11.39&latitude=47.27&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+          "sha256": "da798bb48b7b449387bda906cdad9b8c19ec6af8f1764ac02a52adf34318d8cd",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20210101",
+            "end": "20211231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              11.39,
+              47.27,
+              1207.46
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=11.39&latitude=47.27&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+          "sha256": "7c6971caa819f30a0f2cadf4a7d340142cc6feb6f213b4213ada6f0af2407735",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20220101",
+            "end": "20221231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              11.39,
+              47.27,
+              1207.46
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=11.39&latitude=47.27&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+          "sha256": "4c8974d0d2690102e1febe1d1394d05c473958bb483cb83dcd349df7aa4e884d",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20230101",
+            "end": "20231231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              11.39,
+              47.27,
+              1207.46
+            ]
+          }
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS10M%2CWD10M%2CPS&community=SB&longitude=11.39&latitude=47.27&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+          "sha256": "6894a0bc37399413664fa4e83126892905678dd3c299c8f055288f6266603f3f",
+          "header": {
+            "title": "NASA/POWER Source Native Resolution Hourly Data",
+            "api": {
+              "version": "v2.10.5",
+              "name": "POWER Hourly API"
+            },
+            "sources": [
+              "MERRA2",
+              "SYN1DEG",
+              "POWER"
+            ],
+            "fill_value": -999.0,
+            "time_standard": "UTC",
+            "start": "20240101",
+            "end": "20241231"
+          },
+          "parameters": {
+            "T2M": {
+              "units": "C",
+              "longname": "Temperature at 2 Meters"
+            },
+            "T2MDEW": {
+              "units": "C",
+              "longname": "Dew/Frost Point at 2 Meters"
+            },
+            "RH2M": {
+              "units": "%",
+              "longname": "Relative Humidity at 2 Meters"
+            },
+            "PRECTOTCORR": {
+              "units": "mm/hour",
+              "longname": "Precipitation Corrected"
+            },
+            "ALLSKY_SFC_SW_DWN": {
+              "units": "W m-2",
+              "longname": "All Sky Surface Shortwave Downward Irradiance"
+            },
+            "WS10M": {
+              "units": "m/s",
+              "longname": "Wind Speed at 10 Meters"
+            },
+            "WD10M": {
+              "units": "Degrees",
+              "longname": "Wind Direction at 10 Meters"
+            },
+            "PS": {
+              "units": "kPa",
+              "longname": "Surface Pressure"
+            }
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              11.39,
+              47.27,
+              1207.46
+            ]
+          }
+        }
+      ],
+      "missing_values": {
+        "T2M": 0,
+        "T2MDEW": 0,
+        "RH2M": 0,
+        "PRECTOTCORR": 0,
+        "ALLSKY_SFC_SW_DWN": 0,
+        "WS10M": 0,
+        "WD10M": 0,
+        "PS": 0
+      }
+    }
+  }
+}
