@@ -6,5 +6,6 @@
   "licence": "CC BY 3.0",
   "matched_ids": 81548,
   "taxa_rows": 89588,
-  "distribution_rows": 365875
+  "distribution_rows": 365875,
+  "metadata_redaction": "Email addresses removed from XML metadata; botanical CSV files unchanged."
 }
